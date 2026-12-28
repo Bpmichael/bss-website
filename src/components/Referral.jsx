@@ -12,7 +12,7 @@ export default function Referral() {
         <section className="flex reverse card">
           <section className="section-text">
             <p>
-              Partner with BSS and earn rewards while helping others succeed!
+              Partner with BSB and earn rewards while helping others succeed!
               Whether you are an individual recommending a prospective student
               or an organization interested in an official partnership, our
               Referral Program offers an easy way to generate income. Simply

@@ -9,7 +9,7 @@ import { ChevronLeft, ChevronRight, Pause, Play } from "lucide-react";
 
 const SPECIMENS = [
   {
-    image: "/images/bss_logo.webp",
+    image: "/images/hero_img.webp",
     title: "Institute A",
     location: "Temperate Rainforest, 47°N",
     note: "Light arrives here in columns, not sheets. By the time it reaches the floor it has already been filtered twice — once by cloud, once by leaf.",

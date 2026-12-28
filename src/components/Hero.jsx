@@ -11,7 +11,7 @@ export default function Hero() {
         <section className="flex-wrap">
           <section className="hero-text">
             <h1 className="brand-name">
-              B <span>S</span> S
+              B <span>S</span> B
             </h1>
             <p className="hero-title">{t("hero.title")}</p>
             <p className="hero-subtitle">{t("hero.subtitle")}</p>

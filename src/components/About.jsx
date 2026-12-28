@@ -8,7 +8,7 @@ export default function About() {
   return (
     <section id="About" className="section">
       <h2 className="section-title">{t("about")}</h2>
-      <h3 className="section-subtitle">Know what BSS is all about</h3>
+      <h3 className="section-subtitle">Know what BSB is all about</h3>
       <section className="container">
         <section className="flex reverse card">
           <section className="section-text">
@@ -23,7 +23,7 @@ export default function About() {
           <section className="section-img">
             <img
               className=""
-              src="/images/bss_logo.webp"
+              src="/images/logo.webp"
               alt={t("school.buildingAlt")}
             />
           </section>

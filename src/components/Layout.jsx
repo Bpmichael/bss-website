@@ -28,9 +28,9 @@ export default function Layout({ children }) {
       <div className="nav">
         <div className="nav-inner container">
           <div className="brand">
-            <img src="/images/logo.webp" alt="BSS Logo" />
+            <img src="/images/logo.webp" alt="BSB Logo" />
             <div>
-              <div>Bright Service Solution</div>
+              <div>Bright Student Bridge</div>
               <small className="help">{t("tagline")}</small>
             </div>
           </div>

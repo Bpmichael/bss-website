@@ -13,7 +13,7 @@ export default function SchoolAdmission() {
           <section className="section-text">
             <p>
               Navigating university admissions in a foreign country can be
-              complex, but you don't have to do it alone. At BSS, we offer 100%
+              complex, but you don't have to do it alone. At BSB, we offer 100%
               free expert guidance to help international students secure
               admission into top UK universities, including Ulster University,
               Coventry University, University of Birmingham, Birmingham College,
